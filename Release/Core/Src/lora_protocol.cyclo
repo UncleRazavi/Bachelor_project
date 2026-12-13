@@ -1,0 +1,5 @@
+../Core/Src/lora_protocol.c:11:10:LoraProto_Crc32Sw	4
+../Core/Src/lora_protocol.c:32:17:compute_crc32	2
+../Core/Src/lora_protocol.c:27:6:LoraProto_SetCrcFn	1
+../Core/Src/lora_protocol.c:40:9:LoraProto_Encode	6
+../Core/Src/lora_protocol.c:74:6:LoraProto_Decode	10

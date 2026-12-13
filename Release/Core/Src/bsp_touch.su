@@ -1,0 +1,2 @@
+../Core/Src/bsp_touch.c:22:6:BSP_Touch_Init	32	static
+../Core/Src/bsp_touch.c:46:6:BSP_Touch_Read	32	static

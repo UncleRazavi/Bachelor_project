@@ -1,0 +1,9 @@
+#ifndef CODEC2_HAVE_VERSION
+#define CODEC2_HAVE_VERSION
+
+#define CODEC2_VERSION_MAJOR 0
+#define CODEC2_VERSION_MINOR 0
+#define CODEC2_VERSION_PATCH 0
+#define CODEC2_VERSION "embedded"
+
+#endif

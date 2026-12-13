@@ -1,0 +1,7 @@
+../Core/Src/voice_codec.c:13:7:codec2_malloc	0	static
+../Core/Src/voice_codec.c:18:7:codec2_calloc	0	static
+../Core/Src/voice_codec.c:23:6:codec2_free	0	static
+../Core/Src/voice_codec.c:28:6:VoiceCodec_Init	8	static
+../Core/Src/voice_codec.c:50:6:VoiceCodec_Deinit	8	static
+../Core/Src/voice_codec.c:58:6:VoiceCodec_EncodeFrame	8	static
+../Core/Src/voice_codec.c:70:6:VoiceCodec_DecodeFrame	8	static

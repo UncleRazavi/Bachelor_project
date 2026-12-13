@@ -1,0 +1,12 @@
+../Core/Src/vocoder.c:18:13:put_bits	32	static
+../Core/Src/vocoder.c:29:17:get_bits	40	static
+../Core/Src/vocoder.c:42:14:clampf	24	static
+../Core/Src/vocoder.c:49:17:quantize_scalar	40	static
+../Core/Src/vocoder.c:57:14:dequantize_scalar	32	static
+../Core/Src/vocoder.c:63:6:Vocoder_LpcEncInit	16	static
+../Core/Src/vocoder.c:70:6:Vocoder_LpcDecInit	16	static
+../Core/Src/vocoder.c:78:6:Vocoder_LpcEncodeFrame	2488	static
+../Core/Src/vocoder.c:231:6:Vocoder_LpcDecodeFrame	192	static
+../Core/Src/vocoder.c:341:6:Vocoder_AdpcmInit	16	static
+../Core/Src/vocoder.c:349:6:Vocoder_AdpcmEncodeFrame	56	static
+../Core/Src/vocoder.c:407:6:Vocoder_AdpcmDecodeFrame	48	static

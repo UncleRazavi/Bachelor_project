@@ -1,0 +1,16 @@
+../Core/Src/sx1278.c:87:13:cs_high	0	static
+../Core/Src/sx1278.c:92:13:delay_ms	8	static
+../Core/Src/sx1278.c:101:13:spi_xfer	40	static,ignoring_inline_asm
+../Core/Src/sx1278.c:154:16:reg_read	8	static
+../Core/Src/sx1278.c:164:13:reg_write	0	static
+../Core/Src/sx1278.c:192:13:set_mode	0	static
+../Core/Src/sx1278.c:238:6:SX1278_IsPresent	0	static
+../Core/Src/sx1278.c:243:6:SX1278_ApplyConfig	32	static
+../Core/Src/sx1278.c:331:6:SX1278_RegisterTask	0	static
+../Core/Src/sx1278.c:337:6:SX1278_StartRxContinuous	16	static
+../Core/Src/sx1278.c:197:6:SX1278_Init	16	static
+../Core/Src/sx1278.c:351:6:SX1278_Transmit	24	static
+../Core/Src/sx1278.c:393:6:SX1278_ReadRxPacket	40	static
+../Core/Src/sx1278.c:432:6:SX1278_OnDio0Exti	24	static,ignoring_inline_asm
+../Core/Src/sx1278.c:447:6:SX1278_OnSpiTxRxCplt	0	static
+../Core/Src/sx1278.c:454:6:SX1278_OnSpiError	0	static

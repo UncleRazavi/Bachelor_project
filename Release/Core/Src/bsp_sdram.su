@@ -1,0 +1,3 @@
+../Core/Src/bsp_sdram.c:23:6:BSP_SDRAM_ConfigureMPU	32	static,ignoring_inline_asm
+../Core/Src/bsp_sdram.c:49:6:BSP_SDRAM_InitSequence	32	static
+../Core/Src/bsp_sdram.c:105:6:BSP_SDRAM_SelfTest	12	static,ignoring_inline_asm

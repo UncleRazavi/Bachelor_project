@@ -1,0 +1,9 @@
+../Core/Src/uart_console.c:36:13:kick_tx_dma	8
+../Core/Src/uart_console.c:71:6:UartConsole_Write.part.0	6
+../Core/Src/uart_console.c:58:6:UartConsole_Init	2
+../Core/Src/uart_console.c:71:6:UartConsole_Write	2
+../Core/Src/uart_console.c:98:6:UartConsole_Printf	2
+../Core/Src/uart_console.c:240:6:UartConsole_Poll	30
+../Core/Src/uart_console.c:255:6:UartConsole_OnTxCplt	2
+../Core/Src/uart_console.c:263:6:UartConsole_OnRxCplt	11
+../Core/Src/uart_console.c:287:6:UartConsole_OnError	2

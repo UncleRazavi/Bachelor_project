@@ -1,0 +1,4 @@
+../Core/Src/codec2/pack.c:48:6:pack	1
+../Core/Src/codec2/pack.c:56:6:pack_natural_or_gray	3
+../Core/Src/codec2/pack.c:85:5:unpack	1
+../Core/Src/codec2/pack.c:97:5:unpack_natural_or_gray	3

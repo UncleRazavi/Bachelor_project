@@ -1,0 +1,5 @@
+../Core/Src/codec2/codec2_fft.c:64:6:codec2_fft_free	16	static
+../Core/Src/codec2/codec2_fft.c:72:16:codec2_fft_alloc	32	static
+../Core/Src/codec2/codec2_fft.c:101:17:codec2_fftr_alloc	32	static
+../Core/Src/codec2/codec2_fft.c:115:6:codec2_fftr_free	16	static
+../Core/Src/codec2/codec2_fft.c:129:6:codec2_fft_inplace	4112	static

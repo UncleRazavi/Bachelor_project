@@ -1,0 +1,5 @@
+../Core/Src/codec2/nlp.c:111:7:nlp_create	10
+../Core/Src/codec2/nlp.c:168:6:nlp_destroy	2
+../Core/Src/codec2/nlp.c:210:7:nlp	17
+../Core/Src/codec2/nlp.c:385:7:post_process_sub_multiples	10
+../Core/Src/codec2/nlp.c:456:13:fdmdv_16_to_8	4

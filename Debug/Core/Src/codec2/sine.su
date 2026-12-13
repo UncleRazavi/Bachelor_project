@@ -1,0 +1,13 @@
+../Core/Src/codec2/codec2_fft.h:61:20:codec2_fftri	24	static
+../Core/Src/codec2/codec2_fft.h:78:20:codec2_fft	24	static
+../Core/Src/codec2/sine.c:60:9:c2const_create	72	static
+../Core/Src/codec2/sine.c:102:6:make_analysis_window	8248	static
+../Core/Src/codec2/sine.c:211:7:hpf	24	static
+../Core/Src/codec2/sine.c:232:6:dft_speech	40	static
+../Core/Src/codec2/sine.c:297:6:two_stage_pitch_refinement	48	static
+../Core/Src/codec2/sine.c:345:6:hs_pitch_refinement	80	static
+../Core/Src/codec2/sine.c:400:6:estimate_amplitudes	64	static
+../Core/Src/codec2/sine.c:444:7:est_voicing_mbe	120	static
+../Core/Src/codec2/sine.c:560:6:make_synthesis_window	40	static
+../Core/Src/codec2/sine.c:593:6:synthesise	4160	static
+../Core/Src/codec2/sine.c:654:5:codec2_rand	4	static

@@ -1,0 +1,3 @@
+../Core/Src/codec2/phase.c:51:6:sample_phase	40	static
+../Core/Src/codec2/phase.c:159:6:phase_synth_zero_order	1336	static
+../Core/Src/codec2/phase.c:224:6:mag_to_phase	56	dynamic

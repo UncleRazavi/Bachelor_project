@@ -1,0 +1,16 @@
+../Core/Src/sx1278.c:87:13:cs_high	1
+../Core/Src/sx1278.c:92:13:delay_ms	2
+../Core/Src/sx1278.c:101:13:spi_xfer	18
+../Core/Src/sx1278.c:154:16:reg_read	2
+../Core/Src/sx1278.c:164:13:reg_write	1
+../Core/Src/sx1278.c:192:13:set_mode	1
+../Core/Src/sx1278.c:238:6:SX1278_IsPresent	1
+../Core/Src/sx1278.c:243:6:SX1278_ApplyConfig	9
+../Core/Src/sx1278.c:331:6:SX1278_RegisterTask	1
+../Core/Src/sx1278.c:337:6:SX1278_StartRxContinuous	2
+../Core/Src/sx1278.c:197:6:SX1278_Init	7
+../Core/Src/sx1278.c:351:6:SX1278_Transmit	11
+../Core/Src/sx1278.c:393:6:SX1278_ReadRxPacket	9
+../Core/Src/sx1278.c:432:6:SX1278_OnDio0Exti	5
+../Core/Src/sx1278.c:447:6:SX1278_OnSpiTxRxCplt	3
+../Core/Src/sx1278.c:454:6:SX1278_OnSpiError	3

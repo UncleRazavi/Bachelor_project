@@ -1,0 +1,5 @@
+../Core/Src/codec2/codec2_fft.c:64:6:codec2_fft_free	1
+../Core/Src/codec2/codec2_fft.c:72:16:codec2_fft_alloc	1
+../Core/Src/codec2/codec2_fft.c:101:17:codec2_fftr_alloc	1
+../Core/Src/codec2/codec2_fft.c:115:6:codec2_fftr_free	1
+../Core/Src/codec2/codec2_fft.c:129:6:codec2_fft_inplace	2

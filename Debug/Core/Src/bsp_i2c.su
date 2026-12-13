@@ -1,0 +1,5 @@
+../Core/Src/bsp_i2c.c:14:6:BSP_I2C3_InitMutex	8	static
+../Core/Src/bsp_i2c.c:21:6:BSP_I2C3_Lock	16	static
+../Core/Src/bsp_i2c.c:29:6:BSP_I2C3_Unlock	8	static
+../Core/Src/bsp_i2c.c:36:19:BSP_I2C3_MemWrite	48	static
+../Core/Src/bsp_i2c.c:48:19:BSP_I2C3_MemRead	48	static

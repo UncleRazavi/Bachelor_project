@@ -1,0 +1,4 @@
+../Core/Src/codec2/pack.c:56:6:pack_natural_or_gray	20	static
+../Core/Src/codec2/pack.c:48:6:pack	16	static
+../Core/Src/codec2/pack.c:97:5:unpack_natural_or_gray	20	static
+../Core/Src/codec2/pack.c:85:5:unpack	0	static

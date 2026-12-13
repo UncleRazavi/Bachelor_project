@@ -1,0 +1,9 @@
+../Core/Src/vocoder.c:18:13:put_bits	3
+../Core/Src/vocoder.c:29:17:get_bits	3
+../Core/Src/vocoder.c:63:6:Vocoder_LpcEncInit	2
+../Core/Src/vocoder.c:70:6:Vocoder_LpcDecInit	2
+../Core/Src/vocoder.c:78:6:Vocoder_LpcEncodeFrame	30
+../Core/Src/vocoder.c:231:6:Vocoder_LpcDecodeFrame	19
+../Core/Src/vocoder.c:341:6:Vocoder_AdpcmInit	2
+../Core/Src/vocoder.c:349:6:Vocoder_AdpcmEncodeFrame	8
+../Core/Src/vocoder.c:407:6:Vocoder_AdpcmDecodeFrame	7

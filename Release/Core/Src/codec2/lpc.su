@@ -1,0 +1,9 @@
+../Core/Src/codec2/lpc.c:53:6:pre_emp	12	static
+../Core/Src/codec2/lpc.c:74:6:de_emp	40	static
+../Core/Src/codec2/lpc.c:95:6:hanning_window	40	static
+../Core/Src/codec2/lpc.c:114:6:autocorrelate	20	static
+../Core/Src/codec2/lpc.c:142:6:levinson_durbin	96	dynamic
+../Core/Src/codec2/lpc.c:181:6:inverse_filter	20	static
+../Core/Src/codec2/lpc.c:214:6:synthesis_filter	20	static
+../Core/Src/codec2/lpc.c:240:6:find_aks	2080	dynamic
+../Core/Src/codec2/lpc.c:269:6:weight	32	static

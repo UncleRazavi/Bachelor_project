@@ -1,0 +1,6 @@
+../Core/Src/codec2/interp.c:111:7:sample_log_amp	40	static
+../Core/Src/codec2/interp.c:220:6:interp_Wo	24	static
+../Core/Src/codec2/interp.c:237:6:interp_Wo2	40	static
+../Core/Src/codec2/interp.c:271:7:interp_energy	16	static
+../Core/Src/codec2/interp.c:288:7:interp_energy2	32	static
+../Core/Src/codec2/interp.c:302:6:interpolate_lsp_ver2	48	static

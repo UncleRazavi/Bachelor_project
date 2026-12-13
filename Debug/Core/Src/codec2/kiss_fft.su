@@ -1,0 +1,12 @@
+../Core/Src/codec2/kiss_fft.c:36:13:kf_bfly2	40	static
+../Core/Src/codec2/kiss_fft.c:55:13:kf_bfly4	96	static
+../Core/Src/codec2/kiss_fft.c:100:13:kf_bfly3	96	static
+../Core/Src/codec2/kiss_fft.c:141:13:kf_bfly5	176	static
+../Core/Src/codec2/kiss_fft.c:210:13:kf_bfly_generic	64	static
+../Core/Src/codec2/kiss_fft.c:244:13:kf_work	48	static
+../Core/Src/codec2/kiss_fft.c:328:13:kf_factor	32	static
+../Core/Src/codec2/kiss_fft.c:362:14:kiss_fft_alloc	80	static
+../Core/Src/codec2/kiss_fft.c:392:6:kiss_fft_stride	40	static
+../Core/Src/codec2/kiss_fft.c:407:6:kiss_fft	24	static
+../Core/Src/codec2/kiss_fft.c:411:6:kiss_fft_cleanup	4	static
+../Core/Src/codec2/kiss_fft.c:415:5:kiss_fft_next_fast_size	24	static

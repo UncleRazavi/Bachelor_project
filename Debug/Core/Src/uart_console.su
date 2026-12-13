@@ -1,0 +1,10 @@
+../Drivers/CMSIS/Include/core_cm7.h:2491:22:SCB_CleanDCache_by_Addr	32	static,ignoring_inline_asm
+../Core/Src/uart_console.c:36:13:kick_tx_dma	16	static
+../Core/Src/uart_console.c:58:6:UartConsole_Init	8	static
+../Core/Src/uart_console.c:71:6:UartConsole_Write	24	static
+../Core/Src/uart_console.c:98:6:UartConsole_Printf	272	static
+../Core/Src/uart_console.c:110:13:process_command	328	static
+../Core/Src/uart_console.c:240:6:UartConsole_Poll	136	static
+../Core/Src/uart_console.c:255:6:UartConsole_OnTxCplt	16	static
+../Core/Src/uart_console.c:263:6:UartConsole_OnRxCplt	24	static
+../Core/Src/uart_console.c:287:6:UartConsole_OnError	16	static

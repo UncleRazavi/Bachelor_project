@@ -1,0 +1,6 @@
+../Core/Src/codec2/codec2_fft.h:78:20:codec2_fft	1
+../Core/Src/codec2/comp_prim.h:48:20:cconj	1
+../Core/Src/codec2/comp_prim.h:75:20:cadd	1
+../Core/Src/codec2/phase.c:51:6:sample_phase	2
+../Core/Src/codec2/phase.c:159:6:phase_synth_zero_order	3
+../Core/Src/codec2/phase.c:224:6:mag_to_phase	7

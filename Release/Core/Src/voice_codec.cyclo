@@ -1,0 +1,7 @@
+../Core/Src/voice_codec.c:13:7:codec2_malloc	1
+../Core/Src/voice_codec.c:18:7:codec2_calloc	1
+../Core/Src/voice_codec.c:23:6:codec2_free	1
+../Core/Src/voice_codec.c:28:6:VoiceCodec_Init	6
+../Core/Src/voice_codec.c:50:6:VoiceCodec_Deinit	3
+../Core/Src/voice_codec.c:58:6:VoiceCodec_EncodeFrame	5
+../Core/Src/voice_codec.c:70:6:VoiceCodec_DecodeFrame	5

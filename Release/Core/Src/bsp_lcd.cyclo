@@ -1,0 +1,16 @@
+../Core/Src/bsp_lcd.c:138:6:BSP_LCD_SwapBuffers	4
+../Core/Src/bsp_lcd.c:161:6:BSP_LCD_DrawPixel	3
+../Core/Src/bsp_lcd.c:169:6:BSP_LCD_DrawHLine	7
+../Core/Src/bsp_lcd.c:223:6:BSP_LCD_FillRect.part.0	10
+../Core/Src/bsp_lcd.c:133:6:BSP_LCD_Clear	1
+../Core/Src/bsp_lcd.c:122:6:BSP_LCD_Init	1
+../Core/Src/bsp_lcd.c:190:6:BSP_LCD_DrawVLine	7
+../Core/Src/bsp_lcd.c:212:6:BSP_LCD_DrawRect	3
+../Core/Src/bsp_lcd.c:223:6:BSP_LCD_FillRect	3
+../Core/Src/bsp_lcd.c:265:6:BSP_LCD_FillRoundRect	8
+../Core/Src/bsp_lcd.c:305:6:BSP_LCD_DrawRoundRect	8
+../Core/Src/bsp_lcd.c:348:6:BSP_LCD_DrawCircle	3
+../Core/Src/bsp_lcd.c:382:6:BSP_LCD_FillCircle	3
+../Core/Src/bsp_lcd.c:408:6:BSP_LCD_DrawChar	8
+../Core/Src/bsp_lcd.c:437:6:BSP_LCD_DrawString	4
+../Core/Src/bsp_lcd.c:460:6:BSP_LCD_DrawStringCentered	3

@@ -1,0 +1,9 @@
+../Core/Src/codec2/lpc.c:53:6:pre_emp	2
+../Core/Src/codec2/lpc.c:74:6:de_emp	2
+../Core/Src/codec2/lpc.c:95:6:hanning_window	2
+../Core/Src/codec2/lpc.c:114:6:autocorrelate	3
+../Core/Src/codec2/lpc.c:142:6:levinson_durbin	5
+../Core/Src/codec2/lpc.c:181:6:inverse_filter	3
+../Core/Src/codec2/lpc.c:214:6:synthesis_filter	3
+../Core/Src/codec2/lpc.c:240:6:find_aks	3
+../Core/Src/codec2/lpc.c:269:6:weight	2

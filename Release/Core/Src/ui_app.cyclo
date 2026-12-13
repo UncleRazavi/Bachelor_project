@@ -1,0 +1,9 @@
+../Core/Src/ui_app.c:45:13:inside	4
+../Core/Src/ui_app.c:234:13:append_char	3
+../Core/Src/ui_app.c:38:13:draw_button	1
+../Core/Src/ui_app.c:51:13:draw_header	2
+../Core/Src/ui_app.c:216:13:render	17
+../Core/Src/ui_app.c:313:13:change_screen	2
+../Core/Src/ui_app.c:419:6:UiApp_Init	1
+../Core/Src/ui_app.c:432:6:UiApp_RequestRedraw	1
+../Core/Src/ui_app.c:437:6:UiApp_TaskStep	59

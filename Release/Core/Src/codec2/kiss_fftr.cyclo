@@ -1,0 +1,3 @@
+../Core/Src/codec2/kiss_fftr.c:44:15:kiss_fftr_alloc	7
+../Core/Src/codec2/kiss_fftr.c:82:6:kiss_fftr	2
+../Core/Src/codec2/kiss_fftr.c:135:6:kiss_fftri	2

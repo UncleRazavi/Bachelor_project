@@ -1,0 +1,6 @@
+../Core/Src/codec2/interp.c:111:7:sample_log_amp	3
+../Core/Src/codec2/interp.c:237:6:interp_Wo2	6
+../Core/Src/codec2/interp.c:220:6:interp_Wo	1
+../Core/Src/codec2/interp.c:271:7:interp_energy	1
+../Core/Src/codec2/interp.c:288:7:interp_energy2	1
+../Core/Src/codec2/interp.c:302:6:interpolate_lsp_ver2	2

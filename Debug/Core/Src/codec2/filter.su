@@ -1,0 +1,5 @@
+../Core/Src/codec2/filter.c:47:6:quisk_filt_cfInit	24	static
+../Core/Src/codec2/filter.c:72:6:quisk_filt_destroy	16	static
+../Core/Src/codec2/filter.c:103:5:quisk_cfInterpDecim	64	static
+../Core/Src/codec2/filter.c:232:6:quisk_cfTune	40	static
+../Core/Src/codec2/filter.c:263:6:quisk_ccfFilter	56	static

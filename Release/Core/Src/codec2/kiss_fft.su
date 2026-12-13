@@ -1,0 +1,6 @@
+../Core/Src/codec2/kiss_fft.c:244:13:kf_work	96	static
+../Core/Src/codec2/kiss_fft.c:362:14:kiss_fft_alloc	48	static
+../Core/Src/codec2/kiss_fft.c:392:6:kiss_fft_stride	40	static
+../Core/Src/codec2/kiss_fft.c:407:6:kiss_fft	0	static
+../Core/Src/codec2/kiss_fft.c:411:6:kiss_fft_cleanup	0	static
+../Core/Src/codec2/kiss_fft.c:415:5:kiss_fft_next_fast_size	12	static
