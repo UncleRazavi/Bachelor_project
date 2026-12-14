@@ -39,7 +39,9 @@ static uint32_t compute_crc32(const uint8_t *data, size_t len)
 
 uint8_t LoraProto_Encode(const LoraFrame_t *frame, uint8_t *out_wire, size_t out_cap)
 {
-    if (frame == NULL || out_wire == NULL || frame->payload_len > LORA_PKT_MAX_PAYLOAD) {
+    if (frame == NULL || out_wire == NULL ||
+        frame->payload_len > LORA_PKT_MAX_PAYLOAD ||
+        (frame->payload_len > 0U && frame->payload == NULL)) {
         return 0U;
     }
 
